@@ -43,6 +43,10 @@ npm test
 - Tooth forces come from torque and gear ratios with a fixed 3.5% loss at each mesh.
 - Mainspring torque is flat until the last 24 hours.
 
+## Hosting on Cloudflare
+
+`wrangler.jsonc` sets this up as a Worker that only serves files. Import the repository under Workers & Pages, name the Worker `horologist`, leave the build command and root directory empty, and keep the deploy command `npx wrangler deploy`. Every push to `main` then updates the site. `.assetsignore` lists what stays off the public site.
+
 ## Before putting it on your own domain
 
 Change `og:image` in `index.html` to a full URL. Link previews ignore relative ones.

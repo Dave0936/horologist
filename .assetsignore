@@ -1,0 +1,10 @@
+# In the repository but not on the public site
+.git
+.gitignore
+.wrangler
+node_modules
+tests
+package.json
+package-lock.json
+README.md
+wrangler.jsonc

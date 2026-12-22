@@ -1,0 +1,7 @@
+{
+  // Cloudflare Worker that only serves files: no server code and no build step.
+  // The name must match the Worker's name in the Cloudflare dashboard.
+  "name": "horologist",
+  "compatibility_date": "2026-12-17",
+  "assets": { "directory": "./" }
+}
