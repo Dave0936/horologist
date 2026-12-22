@@ -45,11 +45,11 @@ npm test
 
 ## Hosting on Cloudflare
 
-`wrangler.jsonc` sets this up as a Worker that only serves files. Import the repository under Workers & Pages, name the Worker `horologist`, leave the build command and root directory empty, and keep the deploy command `npx wrangler deploy`. Every push to `main` then updates the site. `.assetsignore` lists what stays off the public site.
+`wrangler.jsonc` sets this up as a Worker that only serves files. The Worker is called `horologist` and lives at https://horologist.david-e1a.workers.dev. To update it from GitHub, open the Worker's Settings, then Builds, and connect this repository. Leave the build command and root directory empty and keep the deploy command `npx wrangler deploy`. Every push to `main` then updates the site. `.assetsignore` lists what stays off the public site.
 
 ## Before putting it on your own domain
 
-Change `og:image` in `index.html` to a full URL. Link previews ignore relative ones.
+Change `og:url` and `og:image` in `index.html` to the new address. Link previews need full URLs.
 
 ## Licences
 
